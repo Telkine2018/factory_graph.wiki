@@ -29,11 +29,13 @@ To build a graph, it is necessary to select the recipes that are included in the
 
 ## Graph edition
 
-- **Right click** remove a recipe from a graph and get it at cursor. It can be put at another position on the graph. The key **Delete** has the same effect.
-- Use the arrow **Up**, **Down**, **Left**, **Right** to move a recipe under the mouse cursor
-- In panels, **Right click** on a recipe open the recipe list panel
+- On graph, **Left click** select or deselect a recipe (toggle)
+- On graph, **Right click** remove a recipe from a graph and get it at cursor. It can be put at another position on the graph. The key **Delete** has the same effect.
+- On graph, **Control Left click** edit the properties of a recipe especially for production
+- On graph, use the arrow **Up**, **Down**, **Left**, **Right** to move a recipe under the mouse cursor
 - The tools **Deconstruction planner** unselects the recipes
 - Blueprinting works as excepted especially to cut and paste part of the graph or save in blueprint book
+- In panels, **Right click** on a recipe open the recipe list panel
 
 ## Production
 
