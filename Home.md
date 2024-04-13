@@ -10,7 +10,7 @@
 To build a graph, it is necessary to select the recipes that are included in the graph.
 
 ### Start 1
-* Enter graph mode
+* Enter graph mode (**Alt K** or top button)
 * Select recipe visibility **All**
 * Click on recipes to include 
 * Select recipe visibility **Selection**
