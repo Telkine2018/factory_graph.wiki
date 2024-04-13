@@ -42,6 +42,6 @@ Click on a product to define the quantity of this product. A negative value mean
 (can be used to compute the end product quantity from the ingredients).
 The matrix solver tries to compute the production/consumption of all products assuming that all intermediates products are consumed by the selected recipes.
 If all works fine, a setup of machine is proposed.
-If the matrix solver failed, it probably means that the constraint on intermediates products should be relaxed. **Ctrl Click** on some products to release the constraints (generally the products that are injected outside or in excess). It is not easy to find the product to release.
+If the matrix solver failed, it probably means that the constraint on intermediates products should be relaxed. **Ctrl Click** on some products to release the constraints (generally the products that are injected outside or in excess). It is not easy to find the products to release.
 
 
