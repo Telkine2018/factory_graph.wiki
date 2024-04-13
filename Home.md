@@ -35,3 +35,13 @@ To build a graph, it is necessary to select the recipes that are included in the
 - The tools **Deconstruction planner** unselects the recipes
 - Blueprinting works as excepted especially to cut and paste part of the graph or save in blueprint book
 
+## Production
+
+Once the recipes are selected, the production panel (button **Production**) allows to define the expected output of product.
+Click on a product to define the quantity of this product. A negative value means that the product in consumed by the recipes and not produced
+(can be used to compute the end product quantity from the ingredients).
+The matrix solver tries to compute the production/consumption of all products assuming that all intermediates products are consumed by the selected recipes.
+If all works fine, a setup of machine is proposed.
+If the matrix solver failed, it probably means that the constraint on intermediates products should be relaxed. **Ctrl Click** on some products to release the constraints (generally the products that are injected outside or in excess). It is not easy to find the product to release.
+
+
