@@ -47,6 +47,6 @@ The matrix solver tries to compute the production/consumption of all products as
 
 If all works fine, a setup of machine is proposed.
 
-If the matrix solver failed, it probably means that the constraint on intermediates products should be relaxed. **Ctrl Click** on some products to release the constraints (generally the products that are injected outside or in excess). It is not easy to find the products to release.
+If the matrix solver failed, it probably means that the constraint on intermediates products should be relaxed. **Ctrl Click** on some products to release the constraints (generally the products that are injected outside or are in excess, such as water or byproducts). The mods tries to propose some item/fluid but the choice are often not relevant. It is not easy to find the right products to unconstraint.
 
 
