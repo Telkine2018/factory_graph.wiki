@@ -33,7 +33,7 @@ To build a graph, it is necessary to select the recipes that are included in the
 * Click on button **Add**
 * Select a **Item** to build
 * Click on the combo box of one recipe, it adds the recipe to the selection
-* On the recipe object in the graph, click on the products of the recipe to add more connected recipes.
+* On the recipe object in the graph, click on the products of the recipe to add more connected recipes (red rectangle below).
 ![doc1](https://github.com/Telkine2018/factory_graph/assets/61066020/9497c89a-8256-4c10-a997-8aac823cd3a0)
 
 
