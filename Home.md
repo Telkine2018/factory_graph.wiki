@@ -1,10 +1,10 @@
 ## Features
 
-* Draw a graph of recipes connected by the products consumed or produced
+* Draw a graph of recipes connected by the products consumed and produced
 * Automatic or manual layout of graph nodes
 * Highlight of connected recipes
 * Input of requested item or fluid
-* Automatic computation of machine layout
+* Automatic computation of a machine layout
 
 ## How to start
 To build a graph, it is necessary to select the recipes that are included in the graph.
