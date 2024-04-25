@@ -57,6 +57,12 @@ The matrix solver tries to compute the production/consumption of all products as
 
 If all works fine, a setup of machine is proposed.
 
-If the matrix solver failed, it probably means that the constraint on intermediates products should be relaxed. **Ctrl Click** on some products to release the constraints (generally the products that are injected outside or are in excess, such as water or byproducts). The mods tries to propose some item/fluid but the choice are often not relevant. It is not easy to find the right products to unconstraint.
+If the matrix solver failed, it probably means that the constraint on intermediates products should be relaxed. **Ctrl Click** on some products to release the constraints (generally the products that are injected outside or are in excess, such as water or byproducts). The mods tries to propose some item/fluid but the choice are often not relevant. It is not easy to find the right products to unconstraint. In **Space exploration**, good choice is 
+**"Thermofluid 25"** and **"Blank data card"** for first level research.
 
+## Layers
+
+A layer can be assigned to a recipe (**Shift click** on recipe on graph). A layer can be any signal. The current layer is choosen in the general settings. 
+
+If the visibility **"setting"** is selected, only layers selected in the general settings are displayed and present in the production panel. But the layers has no effect on the production computation (only display)
 
