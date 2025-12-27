@@ -60,6 +60,12 @@ If all works fine, a setup of machine is proposed.
 If the matrix solver failed, it probably means that the constraint on intermediates products should be relaxed. **Ctrl Click** on some products to release the constraints (generally the products that are injected outside or are in excess, such as water or byproducts). The mods tries to propose some item/fluid but the choice are often not relevant. It is not easy to find the right products to unconstraint. In **Space exploration**, good choice is 
 **"Thermofluid 25"** and **"Blank data card"** for first level research.
 
+### Manual mode
+
+In the manual mode, you can select the count of machine for each machine individually with a (+)/(-) button. The mod compute the consumed and produced quantity for each items/fluid. You can add 10/1/0.1 machines to have accurate computation.
+
+The manual mode is active if there is no target production defined, or if the automatic mode fails to solve the define objectives. it can also be activated with the button <M> on the top of the production panel. In this case, the count of machine is copied from the automatic mode and can be modified.
+
 ## Layers
 
 A layer can be assigned to a recipe (**Shift click** on recipe on graph). A layer can be any signal. The current layer is choosen in the general settings. 
