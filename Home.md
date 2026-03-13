@@ -72,3 +72,8 @@ A layer can be assigned to a recipe (**Shift click** on recipe on graph). A laye
 
 If the visibility **"setting"** is selected, only layers selected in the general settings are displayed and present in the production panel. But the layers has no effect on the production computation (only display)
 
+## Recipe panel
+
+The recipe panel display the list of recipe that consume or product a specific item or fluid. It shows also the currently selected recipe.
+
+
