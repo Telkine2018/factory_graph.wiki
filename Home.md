@@ -53,6 +53,10 @@ Once the recipes are selected, the production panel (button **Production**) allo
 Click on a product to define the quantity of this product. A negative value means that the product in consumed by the recipes and not produced
 (can be used to compute the end product quantity from the ingredients).
 
+![alt](https://raw.githubusercontent.com/Telkine2018/resources/main/factory_graph/production_panel.png)
+
+![alt](https://raw.githubusercontent.com/Telkine2018/resources/main/factory_graph/production_panel_target.png)
+
 The matrix solver tries to compute the production/consumption of all products assuming that all intermediates products are consumed by the selected recipes.
 
 If all works fine, a setup of machine is proposed.
@@ -76,7 +80,10 @@ If the visibility **"setting"** is selected, only layers selected in the general
 
 The recipe panel display the list of recipe that consume or product a specific item or fluid. It shows also the currently selected recipe.
 
-A click on the button ![arrow](https://raw.githubusercontent.com/Telkine2018/factory_graph/refs/heads/main/graphics/arrow-white.png) allows to position the recipe on the graph. **Shift Click** find the machines in the origin surface which run the recipe, and highlight them.
+![alt](https://raw.githubusercontent.com/Telkine2018/resources/main/factory_graph/recipe_panel.png)
+
+
+A click on the button ![arrow](https://raw.githubusercontent.com/Telkine2018/resources/main/factory_graph/goto.png) allows to position the recipe on the graph. **Shift Click** find the machines in the origin surface which run the recipe, and highlight them.
 
 ![alt](https://raw.githubusercontent.com/Telkine2018/resources/main/factory_graph/machine_highlight.png)
 
