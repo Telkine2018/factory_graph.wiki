@@ -76,4 +76,16 @@ If the visibility **"setting"** is selected, only layers selected in the general
 
 The recipe panel display the list of recipe that consume or product a specific item or fluid. It shows also the currently selected recipe.
 
+A click on the button ![arrow](https://raw.githubusercontent.com/Telkine2018/factory_graph/refs/heads/main/graphics/arrow-white.png) allows to position the recipe on the graph. **Shift Click** find the machines in the origin surface which run the recipe, and highlight them.
 
+![alt](https://raw.githubusercontent.com/Telkine2018/resources/main/factory_graph/machine_highlight.png)
+
+## Commands
+
+- <CONTROL><LEFT-CLICK> on a recipe or a product in the graph will lock the display of dash lines. Another <CONTROL><LEFT-CLICK> will unlock the display of dash lines.
+- In the origin surface, <SHIFT><CONTROL><RIGHT-CLICK> on a machine show other machines sharing product or ingredients (view description)
+- In the graph view <SHIFT><CONTROL><RIGHT-CLICK> on a recipe, highlight the recipe in the production panel.
+- In the origin surface, <MIDDLE-CLICK> on a machine switch to graph view and show the recipe of the machine.
+- In the graph view, <MIDDLE-CLICK> on a recipe exit the graph view and highlights the machines which run the recipe.
+- The production panel displays the layer of a recipe, with a green background if the recipe has some machine
+- In the origin surface, <SHIFT><CONTROL><RIGHT-CLICK> with an item/ghost in hand (or an selected entities), opens the recipe panel on this item.
