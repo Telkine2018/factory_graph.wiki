@@ -87,6 +87,14 @@ A click on the button ![arrow](https://raw.githubusercontent.com/Telkine2018/res
 
 ![alt](https://raw.githubusercontent.com/Telkine2018/resources/main/factory_graph/machine_highlight.png)
 
+## Temperature
+
+- In some recipes, it is possible to choose the temperature for some input fluids or some output fluids. 
+- Fluid with different temperatures are considered as  different products and cannot be connected together. 
+- The values of the temperatures are the temperature of the output fluids of the the known recipe. At this time, it is not possible to define new temperatures, but this functionality will be added if necessary.
+
+![alt](https://raw.githubusercontent.com/Telkine2018/resources/main/factory_graph/temperature.png)
+
 ## Commands
 
 - <CONTROL><LEFT-CLICK> on a recipe or a product in the graph will lock the display of dash lines. Another <CONTROL><LEFT-CLICK> will unlock the display of dash lines.
